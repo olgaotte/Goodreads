@@ -1,4 +1,4 @@
-# Olga Otte
+
 [olgaotte/README.md](https://github.com/olgaotte/Goodreads/blob/main/README.md)
 
 Hi, I'm Olga Otte.
