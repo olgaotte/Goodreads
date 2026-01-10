@@ -1,5 +1,6 @@
 # Olga Otte
 olgaotte/README.md
+
 Hi, I'm Olga Otte
 I like to learn anything by doing and this is a thing - I am not software engineer and coding is not my second nature. I am physics major, specifically in magnetic materials, which were popular in HDD industry (for heads and media).
 
