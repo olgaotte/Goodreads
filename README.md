@@ -1,2 +1,2 @@
-# Goodreads
-Dataset for Goodreads
+# Olga Otte
+Short CV
